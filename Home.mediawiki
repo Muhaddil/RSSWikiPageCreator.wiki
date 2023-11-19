@@ -21,6 +21,7 @@ npm ejecutar desarrollador
 ===Apoyo===
 Si tiene algún problema o tiene alguna pregunta sobre Creador de páginas wiki, comuníquese con 
 English) Lenni en Discord o [https://www.reddit.com/user/Lenni009 u/Lenni009] en Reddit para más información.
+
 Español) Muhaddil en discord
 
 ===Documentación del código===
