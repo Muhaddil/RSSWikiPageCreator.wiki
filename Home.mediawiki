@@ -19,7 +19,9 @@ npm ejecutar desarrollador
 
 ¡Las contribuciones de la comunidad son bienvenidas! Si desea contribuir al Creador de páginas Wiki, consulte las [https://github.com/example/WikiPageCreator/blob/main/CONTRIBUTING.md pautas de contribución].
 ===Apoyo===
-Si tiene algún problema o tiene alguna pregunta sobre Creador de páginas wiki, comuníquese con Lenni#4423 en Discord o [https://www.reddit.com/user/Lenni009 u/Lenni009] en Reddit. para más información.
+Si tiene algún problema o tiene alguna pregunta sobre Creador de páginas wiki, comuníquese con 
+English) Lenni en Discord o [https://www.reddit.com/user/Lenni009 u/Lenni009] en Reddit para más información.
+Español) Muhaddil en discord
 
 ===Documentación del código===
 * [[Conceptos generales]]
