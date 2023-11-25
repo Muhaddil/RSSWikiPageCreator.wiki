@@ -17,7 +17,7 @@ Para iniciar el servidor de desarrollo, ejecute este comando:
 npm run dev
 ```
 
-¡Las contribuciones de la comunidad son bienvenidas! Si desea contribuir consulte el[https://github.com/example/WikiPageCreator/blob/main/CONTRIBUTING.md pautas de contribución].
+¡Las contribuciones de la comunidad son bienvenidas! Si desea contribuir consulte las [https://github.com/example/WikiPageCreator/blob/main/CONTRIBUTING.md pautas de contribución].
 
 ===Apoyo===
 Si tiene algún problema o tiene alguna pregunta sobre el Creador de páginas wiki, comuníquese con:
