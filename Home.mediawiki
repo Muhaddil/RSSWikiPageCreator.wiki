@@ -17,17 +17,17 @@ Para iniciar el servidor de desarrollo, ejecute este comando:
 npm run dev
 ```
 
-¡Las contribuciones de la comunidad son bienvenidas! Si desea contribuir al creador de la página Wiki de Eisvana, consulte el[https://github.com/example/WikiPageCreator/blob/main/CONTRIBUTING.md pautas de contribución].
+¡Las contribuciones de la comunidad son bienvenidas! Si desea contribuir consulte el[https://github.com/example/WikiPageCreator/blob/main/CONTRIBUTING.md pautas de contribución].
 
 ===Apoyo===
-Si tiene algún problema o tiene alguna pregunta sobre Eisvana Wiki Page Creator, comuníquese con:
+Si tiene algún problema o tiene alguna pregunta sobre el Creador de páginas wiki, comuníquese con:
 
 Ingles) Lenni en Discord o [https://www.reddit.com/user/Lenni009 u/Lenni009] en Reddit.
 
 Español) Muhaddil en Discord o [https://www.reddit.com/user/MuhaddilESP u/MuhaddilESP] en Reddit.
 
-===Code Documentation===
-* [[General Concepts]]
-* [[Pages]]
-* [[Functions]]
+===Documentación del código===
+* [[General Concepts|Conceptos generales]]
+* [[Pages|Páginas]]
+* [[Functions|Funciones]]
 * [[Variables]]
