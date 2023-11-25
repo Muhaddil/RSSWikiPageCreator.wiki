@@ -1,10 +1,10 @@
-==Functions==
-The functions are sorted by their file.
+==Funciones==
+Las funciones están ordenadas por su archivo.
 
-===common===
+===Común===
 * [[common.js]]
 
-===pages===
+===Páginas===
 * [[base.js]]
 * [[biofrig.js]]
 * [[derelict.js]]
@@ -16,7 +16,7 @@ The functions are sorted by their file.
 * [[starship.js]]
 * [[system.js]]
 
-===modules===
+===Módulos===
 * [[actions.js]]
 * [[albumactions.js]]
 * [[footer.js]]
@@ -31,7 +31,7 @@ The functions are sorted by their file.
 * [[locationLogic.js]]
 * [[planetMoonLogic.js]]
 
-===datalists===
+===Listas de datos===
 * [[creatureDatalists.js]]
 * [[floraDatalists.js]]
 * [[mineralDatalists.js]]
