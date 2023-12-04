@@ -10,7 +10,7 @@ Para obtener información detallada sobre cómo utilizar Creador de páginas wik
 ===Contribuyendo===
 Clona el repositorio y luego ejecuta el siguiente comando:
 ```bat
-npm yo
+npm i
 ```
 Para iniciar el servidor de desarrollo, ejecute este comando:
 ```bat
