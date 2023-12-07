@@ -29,5 +29,5 @@ Español) Muhaddil en Discord o [https://www.reddit.com/user/MuhaddilESP u/Muhad
 ===Documentación del código===
 * [[General Concepts|Conceptos generales]]
 * [[Páginas|Páginas]]
-* [[Functions|Funciones]]
+* [[Funciones|Funciones]]
 * [[Variables]]
