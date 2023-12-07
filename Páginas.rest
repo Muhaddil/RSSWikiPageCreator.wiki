@@ -1,0 +1,13 @@
+==Paginas de WikiPageCreator==
+¡Bienvenido a la documentación de las páginas del Creador de páginas wiki! Esta página sirve como punto de partida para comprender todas las diferentes opciones disponibles que tiene esta web.
+
+==Diferentes páginas==
+El Creador de páginas wiki es un proyecto de sitio web diseñado para facilitar la creación de nuevas páginas wiki para tus descubrimientos en No Man's Sky. El cual tiene usa serie de diferentes páginas dentro de la misma web, las cuales cada una sirve para una función especifica.
+
+===Bases===
+La primera página es la de las bases, la cual sirve para poder subir tu base a la wiki de NMS en nombre de la RSS y puedes decidir si cuenta en el censo de la civilización o no. Si no sabes lo que es el censo puedes ver esta página: [https://nomanssky.fandom.com/es/wiki/Censos_RSS Censo RSS]
+
+===Fauna===
+La segunda página es la de fauna, en la cual puedes subir todo tipo de fauna de manera muy facil a la wiki! 
+
+'''WORK IN PROGRESS'''
